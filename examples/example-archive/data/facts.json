@@ -1,0 +1,119 @@
+[
+  {
+    "id": "f001",
+    "person_id": "p001",
+    "type": "marriage",
+    "value": "1865-09-02, Millbrook",
+    "level": 3,
+    "status": "current",
+    "source_ids": [
+      "s001"
+    ],
+    "record_image": "records/r001.svg",
+    "gap": null
+  },
+  {
+    "id": "f002",
+    "person_id": "p002",
+    "type": "marriage",
+    "value": "1865-09-02, Millbrook",
+    "level": 3,
+    "status": "current",
+    "source_ids": [
+      "s001"
+    ],
+    "record_image": "records/r001.svg",
+    "gap": null
+  },
+  {
+    "id": "f003",
+    "person_id": "p003",
+    "type": "birth",
+    "value": "1870-03-14, Millbrook",
+    "level": 3,
+    "status": "current",
+    "source_ids": [
+      "s002"
+    ],
+    "record_image": "records/r002.svg",
+    "gap": null
+  },
+  {
+    "id": "f004",
+    "person_id": "p002",
+    "type": "birth",
+    "value": "1843-05-11, Millbrook",
+    "level": 3,
+    "status": "current",
+    "source_ids": [
+      "s003"
+    ],
+    "record_image": "records/r003.svg",
+    "gap": null
+  },
+  {
+    "id": "f005",
+    "person_id": "p002",
+    "type": "birth",
+    "value": "1845, Millbrook",
+    "level": 2,
+    "status": "superseded",
+    "source_ids": [
+      "s005"
+    ],
+    "record_image": null,
+    "gap": null
+  },
+  {
+    "id": "f006",
+    "person_id": "p004",
+    "type": "death",
+    "value": "1901, Millbrook (index entry only)",
+    "level": 0,
+    "status": "current",
+    "source_ids": [
+      "s004"
+    ],
+    "record_image": null,
+    "gap": "Death certificate image for Clara Thorn, Example County, 1901, not yet obtained."
+  },
+  {
+    "id": "f007",
+    "person_id": "p005",
+    "type": "birth",
+    "value": "1868, Millbrook",
+    "level": 1,
+    "status": "current",
+    "source_ids": [
+      "s006"
+    ],
+    "record_image": null,
+    "gap": "No record image attached. Tree file claim only."
+  },
+  {
+    "id": "f008",
+    "person_id": "p006",
+    "type": "birth",
+    "value": "1868, Millbrook",
+    "level": 1,
+    "status": "current",
+    "source_ids": [
+      "s006"
+    ],
+    "record_image": null,
+    "gap": "No record image attached. Tree file claim only."
+  },
+  {
+    "id": "f009",
+    "person_id": "p007",
+    "type": "residence",
+    "value": "Millbrook",
+    "level": 1,
+    "status": "current",
+    "source_ids": [
+      "s006"
+    ],
+    "record_image": null,
+    "gap": "Living person. No dates are recorded for living profiles."
+  }
+]

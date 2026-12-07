@@ -1,0 +1,44 @@
+[
+  {
+    "id": "p001",
+    "display_name": "Elias Thorn",
+    "living": false,
+    "notes": "Invented example person."
+  },
+  {
+    "id": "p002",
+    "display_name": "Miriam Vale",
+    "living": false,
+    "notes": "Invented example person."
+  },
+  {
+    "id": "p003",
+    "display_name": "Thomas Thorn",
+    "living": false,
+    "notes": "Invented example person."
+  },
+  {
+    "id": "p004",
+    "display_name": "Clara Thorn",
+    "living": false,
+    "notes": "Invented example person. Death known from an index entry only."
+  },
+  {
+    "id": "p005",
+    "display_name": "Samuel Thorn (profile A)",
+    "living": false,
+    "notes": "Invented example person. One of a highly probable pair, held."
+  },
+  {
+    "id": "p006",
+    "display_name": "Samuel Thorn (profile B)",
+    "living": false,
+    "notes": "Invented example person. One of a highly probable pair, held."
+  },
+  {
+    "id": "p007",
+    "display_name": "Ada Thorn",
+    "living": true,
+    "notes": "Invented example person, living. No dates anywhere in this archive."
+  }
+]

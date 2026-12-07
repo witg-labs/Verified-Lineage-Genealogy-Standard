@@ -1,0 +1,48 @@
+[
+  {
+    "id": "rel001",
+    "person_a": "p001",
+    "person_b": "p002",
+    "type": "spouse",
+    "state": "documented",
+    "level": 3,
+    "fact_ids": [
+      "f001",
+      "f002"
+    ]
+  },
+  {
+    "id": "rel002",
+    "person_a": "p001",
+    "person_b": "p003",
+    "type": "parent_child",
+    "state": "documented",
+    "level": 3,
+    "fact_ids": [
+      "f003"
+    ]
+  },
+  {
+    "id": "rel003",
+    "person_a": "p005",
+    "person_b": "p006",
+    "type": "possible_duplicate",
+    "state": "highly_probable_held",
+    "level": 1,
+    "fact_ids": [
+      "f007",
+      "f008"
+    ]
+  },
+  {
+    "id": "rel004",
+    "person_a": "p002",
+    "person_b": "p007",
+    "type": "parent_child",
+    "state": "asserted",
+    "level": 1,
+    "fact_ids": [
+      "f009"
+    ]
+  }
+]

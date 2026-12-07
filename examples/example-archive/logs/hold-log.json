@@ -1,0 +1,26 @@
+[
+  {
+    "id": "h001",
+    "pair": [
+      "p005",
+      "p006"
+    ],
+    "flagged_by": "person",
+    "date": "2026-12-01",
+    "decision": "held",
+    "reason": "Name, birth year, parents, and children all line up, but the two profiles may be cousins of the same name. Alignment is not proof.",
+    "missing_record": "A marriage or death record for either Samuel Thorn that names his parents, Example County, 1868 to 1920."
+  },
+  {
+    "id": "h002",
+    "pair": [
+      "p004",
+      "p003"
+    ],
+    "flagged_by": "import",
+    "date": "2026-12-01",
+    "decision": "rejected",
+    "reason": "An import suggested Clara Thorn was Thomas Thorn's wife. The only support is an index entry with a matching surname, and the ages do not work.",
+    "missing_record": "Marriage record image for Thomas Thorn, Example County, 1885 to 1905, naming his spouse."
+  }
+]

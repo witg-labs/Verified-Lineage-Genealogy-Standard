@@ -1,0 +1,27 @@
+[
+  {
+    "id": "c001",
+    "person_id": "p002",
+    "fact_type": "birth",
+    "values": [
+      {
+        "value": "1843-05-11",
+        "source_ids": [
+          "s003"
+        ],
+        "rank": "primary record image",
+        "status": "current"
+      },
+      {
+        "value": "1845",
+        "source_ids": [
+          "s005"
+        ],
+        "rank": "secondary, obituary",
+        "status": "superseded"
+      }
+    ],
+    "controlling_value": "1843-05-11",
+    "state": "resolved_by_rank"
+  }
+]

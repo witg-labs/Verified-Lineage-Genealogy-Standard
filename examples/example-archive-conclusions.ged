@@ -1,0 +1,31 @@
+0 HEAD
+1 SOURC VLGS
+1 NOTE Conclusions only extract from a Verified Lineage Genealogy Standard archive. This file carries no proof, no evidence levels, no conflicts, and no hold log. The proof is in the VLGS package exported with it. Inclusion of a link here is not documentation.
+1 GEDC
+2 VERS 5.5.1
+1 CHAR UTF-8
+0 @I1@ INDI
+1 NAME Elias /Thorn/
+0 @I2@ INDI
+1 NAME Miriam /Vale/
+1 BIRT
+2 DATE 1843
+0 @I3@ INDI
+1 NAME Thomas /Thorn/
+1 BIRT
+2 DATE 1870
+0 @I4@ INDI
+1 NAME Clara /Thorn/
+1 DEAT
+2 DATE 1901
+0 @I5@ INDI
+1 NAME Samuel /Thorn/
+1 BIRT
+2 DATE 1868
+0 @I6@ INDI
+1 NAME Samuel /Thorn/
+1 BIRT
+2 DATE 1868
+0 @I7@ INDI
+1 NAME Ada /Thorn/
+0 TRLR

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "s001",
+    "title": "Marriage register image, Thorn and Vale, 1865",
+    "credit": "Example County Register Office, register image supplied for this example",
+    "kind": "record_image"
+  },
+  {
+    "id": "s002",
+    "title": "Birth register image, Thomas Thorn, 1870",
+    "credit": "Example County Register Office, register image supplied for this example",
+    "kind": "record_image"
+  },
+  {
+    "id": "s003",
+    "title": "Birth register image, Miriam Vale, 1843",
+    "credit": "Example County Register Office, register image supplied for this example",
+    "kind": "record_image"
+  },
+  {
+    "id": "s004",
+    "title": "Death index entry, Clara Thorn, 1901",
+    "credit": "Example National Death Index, entry 0000",
+    "kind": "index"
+  },
+  {
+    "id": "s005",
+    "title": "Obituary of Miriam Vale, Example Gazette, 1919",
+    "credit": "Example Gazette, supplied by the example archive contributor",
+    "kind": "obituary"
+  },
+  {
+    "id": "s006",
+    "title": "Imported example tree file",
+    "credit": "An invented GEDCOM supplied for this example",
+    "kind": "compiled_tree"
+  }
+]
