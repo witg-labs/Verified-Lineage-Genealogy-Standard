@@ -21,6 +21,7 @@ package.vlgs
     facts.json
     relationships.json
     sources.json
+    designations.json   (added by Amendment v1.1)
   records/
     <record-id>.<ext>     One file per record image
   photos/
@@ -42,7 +43,7 @@ Required fields:
 | `archive_name` | Display name of the archive |
 | `exported_at` | ISO 8601 date and time of the export |
 | `exported_by` | Name or handle of the person who exported it |
-| `counts` | Object with `persons`, `facts`, `relationships`, `sources`, `records`, `photos` totals |
+| `counts` | Object with `persons`, `facts`, `relationships`, `sources`, `records`, `photos` totals, plus `designations` when the archive carries recorded designations (Amendment v1.1) |
 | `counts_by_level` | Object with counts of facts and relationships at each evidence level, keys `0`, `1`, `2`, `3` |
 | `files` | Object mapping every other path in the package to its SHA-256 hash, so a reader can confirm nothing was changed after export |
 

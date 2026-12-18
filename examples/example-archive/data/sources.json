@@ -34,5 +34,23 @@
     "title": "Imported example tree file",
     "credit": "An invented GEDCOM supplied for this example",
     "kind": "compiled_tree"
+  },
+  {
+    "id": "s007",
+    "title": "Census page image, Millbrook, 1850",
+    "credit": "Example County Census, page image supplied for this example",
+    "kind": "record_image"
+  },
+  {
+    "id": "s008",
+    "title": "Census page image, Millbrook, 1870",
+    "credit": "Example County Census, page image supplied for this example",
+    "kind": "record_image"
+  },
+  {
+    "id": "s009",
+    "title": "Parish membership roll image, Millbrook, 1871",
+    "credit": "Example Parish Register Office, roll image supplied for this example",
+    "kind": "record_image"
   }
 ]

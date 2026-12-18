@@ -1,5 +1,13 @@
 # Changelog
 
+## Amendment v1.1, December 18, 2026 (adopted, additive)
+
+- Added `spec/VLGS_AMENDMENT_v1.1.md`: three additive sections to the frozen v1.0 standard. Amendment A, recorded designations (new Section 3.9): race and ethnicity recorded as evidence, never asserted as identity; terms verbatim on their citations, affiliations kept distinct, no carrying, nothing on living profiles, a designation never moves an evidence level. Amendment B, profile detail fields (new Section 5.5): occupation, cause of death, residence, physical description quoted from the record that states it, haplogroups under the carry rule, all cited and leveled like any fact. Amendment C, conflicts display (new Section 3.10): the display floor for Rule 8, standing on the profile, both values with sources and rank, level consequence stated.
+- `spec/EXPORT_FORMAT.md`: package layout gains `data/designations.json`; manifest carries a designations count.
+- Example archive gains an invented person (Josiah Thorn) carrying two conflicting census terms and one affiliation, with three labeled placeholder record images.
+- `tools/validate_vlgs.py` gains three checks, 20 of 20 passing. The v1.0 spec file is unchanged.
+
+
 ## v1.0, December 7, 2026 (frozen, published)
 
 - Spec frozen as v1.0 and the repo published, per the plan set at v0.1.

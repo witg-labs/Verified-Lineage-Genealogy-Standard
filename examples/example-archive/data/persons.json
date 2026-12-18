@@ -40,5 +40,11 @@
     "display_name": "Ada Thorn",
     "living": true,
     "notes": "Invented example person, living. No dates anywhere in this archive."
+  },
+  {
+    "id": "p008",
+    "display_name": "Josiah Thorn",
+    "living": false,
+    "notes": "Invented example person. Carries recorded designations under Amendment v1.1: two conflicting census terms and one affiliation."
   }
 ]

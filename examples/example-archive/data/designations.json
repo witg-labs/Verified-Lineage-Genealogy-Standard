@@ -1,0 +1,35 @@
+[
+  {
+    "id": "d001",
+    "person_id": "p008",
+    "source_id": "s007",
+    "kind": "term",
+    "term_verbatim": "Mulatto",
+    "community_name": null,
+    "scope": "person",
+    "record_year": 1850,
+    "note": "Term as written on the 1850 census page image."
+  },
+  {
+    "id": "d002",
+    "person_id": "p008",
+    "source_id": "s008",
+    "kind": "term",
+    "term_verbatim": "Indian",
+    "community_name": null,
+    "scope": "person",
+    "record_year": 1870,
+    "note": "Term as written on the 1870 census page image. Conflicts with d001. Both stand, unresolved, per Amendment A."
+  },
+  {
+    "id": "d003",
+    "person_id": "p008",
+    "source_id": "s009",
+    "kind": "affiliation",
+    "term_verbatim": null,
+    "community_name": "Millbrook Parish congregation",
+    "scope": "person",
+    "record_year": 1871,
+    "note": "Named on the parish membership roll. An affiliation, kept distinct from any term, per Amendment A."
+  }
+]
