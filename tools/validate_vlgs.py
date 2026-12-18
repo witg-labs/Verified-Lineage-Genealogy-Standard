@@ -31,6 +31,7 @@ def load(rel):
 
 
 persons = load("data/persons.json")
+designations = load("data/designations.json")
 facts = load("data/facts.json")
 rels = load("data/relationships.json")
 sources = load("data/sources.json")
@@ -55,7 +56,8 @@ all_files = {**data_files, **media_files}
 manifest = {
     "format": "VLGS",
     "format_version": "1.0",
-    "standard_version": "1.0",
+    "standard_version": "1.1",
+    "amendments": ["1.1"],
     "archive_name": "example-archive",
     "exported_at": "2026-12-07T00:00:00-05:00",
     "exported_by": "VLGS example builder",
@@ -64,6 +66,7 @@ manifest = {
         "facts": len(facts),
         "relationships": len(rels),
         "sources": len(sources),
+        "designations": len(designations),
         "records": len(list((EX / "records").glob("*"))),
         "photos": len(list((EX / "photos").glob("*"))),
     },
@@ -117,6 +120,21 @@ check("example includes an index-only (Level 0) fact and a highly probable held 
       any(f["level"] == 0 for f in pkg_facts)
       and any(r["state"] == "highly_probable_held" for r in json.loads(pkg["data/relationships.json"])))
 
+# ---------- Amendment v1.1 checks ----------
+pkg_des = json.loads(pkg["data/designations.json"])
+pkg_sources = json.loads(pkg["data/sources.json"])
+source_ids = {s["id"] for s in pkg_sources}
+check("amendment A: every designation rides a citation, verbatim, with kind, scope, and year",
+      all(d["source_id"] in source_ids and d["kind"] in ("term", "affiliation")
+          and d["scope"] in ("person", "household", "section", "class") and d["record_year"]
+          and (d["term_verbatim"] if d["kind"] == "term" else d["community_name"])
+          for d in pkg_des)
+      and any(d["kind"] == "term" for d in pkg_des) and any(d["kind"] == "affiliation" for d in pkg_des))
+check("amendment C: every rank-resolved conflict keeps its superseded value in the export",
+      all(any(v["status"] == "superseded" for v in c["values"])
+          and any(v["status"] == "current" and v["value"] == c["controlling_value"] for v in c["values"])
+          for c in pkg_conf if c["state"] == "resolved_by_rank"))
+
 # A reader can verify one documented link end to end from the package alone:
 doc = next(r for r in json.loads(pkg["data/relationships.json"]) if r["state"] == "documented")
 support = [f for f in pkg_facts if f["id"] in doc["fact_ids"]]
@@ -152,6 +170,10 @@ check("dual export: GEDCOM extract produced with the package, labeled conclusion
 ada_idx = next(i for i, p in enumerate(pkg_persons, 1) if p["living"])
 check("dual export: GEDCOM extract carries no date for the living profile",
       f"@I{ada_idx}@ INDI" in ged and "DATE" not in ged.split(f"@I{ada_idx}@ INDI")[1].split("0 @")[0])
+check("amendment A: no designation or physical description on a living person, package or extract",
+      all(d["person_id"] not in living_ids for d in pkg_des)
+      and all(not (f["person_id"] in living_ids and f["type"] == "description") for f in pkg_facts)
+      and all(d["term_verbatim"] not in ged for d in pkg_des if d["term_verbatim"]))
 
 # ---------- Ingestion cap test (standard Section 6) ----------
 ged_in = (ROOT / "examples" / "sample-import.ged").read_text()

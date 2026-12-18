@@ -115,5 +115,18 @@
     ],
     "record_image": null,
     "gap": "Living person. No dates are recorded for living profiles."
+  },
+  {
+    "id": "f010",
+    "person_id": "p008",
+    "type": "birth",
+    "value": "about 1819, Millbrook",
+    "level": 2,
+    "status": "current",
+    "source_ids": [
+      "s007"
+    ],
+    "record_image": "records/r004.svg",
+    "gap": null
   }
 ]

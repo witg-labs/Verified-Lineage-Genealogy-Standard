@@ -2,7 +2,7 @@
 
 By Jequan Davis, Written In The Genome.
 
-**Version 1.0, frozen and published December 7, 2026.**
+**Version 1.0, frozen and published December 7, 2026. Amendment v1.1 adopted December 18, 2026.**
 
 VLGS is a standard for running a genealogy archive on proof. It is universal: it is written for any family, any community, and any country, not for one archive or one research tradition. Any archive, tool, or researcher can adopt it.
 
@@ -81,6 +81,7 @@ GEDCOM carries the conclusions. The .vlgs package carries the proof. The full fo
 ## Read it
 
 - `spec/VLGS_SPEC_v1.0.md`: the standard itself, frozen at v1.0.
+- `spec/VLGS_AMENDMENT_v1.1.md`: Amendment v1.1, adopted December 18, 2026: recorded designations, profile detail fields, and the conflicts display floor. Additive; v1.0 is unchanged.
 - `spec/EXPORT_FORMAT.md`: the .vlgs package format in full.
 - `examples/example-archive/`: an example archive of invented people covering every hard rule case, including an index only finding held as Unproven, an obvious alignment held as Highly probable, a merge rejected with the missing record named in the hold log, and a conflict with a superseded value still visible.
 - `examples/sample-import.ged`: the test GEDCOM used by the validator's ingestion checks.
@@ -92,7 +93,7 @@ Earlier drafts (v0.1 to v0.4, including the drafts under the former name, Verifi
 ## Status and what comes next
 
 - **v1.0 is frozen.** Changes to the standard after v1.0 are made as a new version, in the open, with the change and the reason recorded in `CHANGELOG.md`.
-- **In preparation, not part of v1.0:** an additive v1.1 amendment covering recorded designations (the words a record itself uses for a person, stored verbatim and attached to that record, never as a profile level label), standard profile detail fields (occupation, residence, cause of death, haplogroups under a strict carry rule, and physical description quoted from the record that states it), and a standing conflicts display on every profile. v1.0 stays frozen while the amendment is drafted.
+- **Amendment v1.1, adopted December 18, 2026:** an additive amendment covering recorded designations (the words a record itself uses for a person, stored verbatim and attached to that record, never as a profile level label), standard profile detail fields (occupation, residence, cause of death, haplogroups under a strict carry rule, and physical description quoted from the record that states it), and a standing conflicts display on every profile. v1.0 stays frozen; the amendment is in force alongside it.
 - **The app** that runs an archive under this standard is a separate project, and its code visibility is a separate decision. The standard stands on its own, with or without the app.
 - **First archive:** the Tidewater Creole Family Archive is run under VLGS by its author, and the standard's rules were settled against its records. No real person's data, record image, or dates appear anywhere in this repo; every example person is invented, and every example record image is a labeled placeholder that says so on its face.
 

@@ -28,4 +28,8 @@
 2 DATE 1868
 0 @I7@ INDI
 1 NAME Ada /Thorn/
+0 @I8@ INDI
+1 NAME Josiah /Thorn/
+1 BIRT
+2 DATE 1819
 0 TRLR
