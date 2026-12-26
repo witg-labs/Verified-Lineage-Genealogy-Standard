@@ -100,3 +100,8 @@ Earlier drafts (v0.1 to v0.4, including the drafts under the former name, Verifi
 ## Who this is for
 
 Family historians who want their conclusions to survive scrutiny. Community archives working in endogamous or small populations, where same name traps are the norm. Tool builders who want an export format that carries proof instead of dropping it. And any researcher who has ever inherited a tree full of facts with no way to tell which ones were ever checked.
+
+
+## Citation
+
+Verified Lineage Genealogy Standard (VLGS), by Jequan Davis, Written In The Genome. Archived on Zenodo. Cite all versions (concept DOI, always resolves to the latest): https://doi.org/10.5281/zenodo.24959992. The version 1.0 deposit: https://doi.org/10.5281/zenodo.24959993.
